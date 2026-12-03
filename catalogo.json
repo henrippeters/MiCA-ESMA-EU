@@ -1,0 +1,72 @@
+[
+  {
+    "celex": "32023R1114",
+    "titulo": "MiCA",
+    "fonte": "https://publications.europa.eu/resource/cellar/01d55833-0660-11ee-b12e-01aa75ed71a1.0006.01/DOC_1",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1114",
+    "edicao": "Original em inglês, Jornal Oficial da União Europeia; verificar alterações e consolidações para a data pesquisada",
+    "sha256": "491a2f0014d56ffb33289f91229d21fae3bc783457eedeff0c48f06dbb06d731",
+    "data_coleta": "2026-12-03T14:34:08.938413+00:00",
+    "arquivo": "32023R1114.pdf"
+  },
+  {
+    "celex": "32014L0065",
+    "titulo": "MiFID II",
+    "fonte": "https://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0006.01/DOC_1",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32014L0065",
+    "edicao": "Original em inglês, Jornal Oficial da União Europeia; verificar alterações e consolidações para a data pesquisada",
+    "sha256": "28dfda0f6a6539b664f823d42041f6bc2a989734d065b9cce0257a991c1a6338",
+    "data_coleta": "2026-12-03T14:34:08.963822+00:00",
+    "arquivo": "32014L0065.pdf"
+  },
+  {
+    "celex": "32014R0600",
+    "titulo": "MiFIR",
+    "fonte": "https://publications.europa.eu/resource/cellar/3b729ddf-f1f7-11e3-8cd4-01aa75ed71a1.0006.01/DOC_1",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32014R0600",
+    "edicao": "Original em inglês, Jornal Oficial da União Europeia; verificar alterações e consolidações para a data pesquisada",
+    "sha256": "24fae9245add7cd1eef5d0125ba245146c1613054ab051abb0139d3cbe893e1b",
+    "data_coleta": "2026-12-03T14:34:08.938031+00:00",
+    "arquivo": "32014R0600.pdf"
+  },
+  {
+    "celex": "32022R0858",
+    "titulo": "DLT Pilot Regime",
+    "fonte": "https://publications.europa.eu/resource/cellar/b563a601-e245-11ec-a534-01aa75ed71a1.0006.01/DOC_1",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32022R0858",
+    "edicao": "Original em inglês, Jornal Oficial da União Europeia; verificar alterações e consolidações para a data pesquisada",
+    "sha256": "e060ec1ec80830ba2cd06dd09d4e9f92cadb41923e5d00c55ba6b77dc7e733b8",
+    "data_coleta": "2026-12-03T14:34:08.937746+00:00",
+    "arquivo": "32022R0858.pdf"
+  },
+  {
+    "celex": "32017R1129",
+    "titulo": "Prospectus Regulation",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32017R1129",
+    "fonte": "https://publications.europa.eu/resource/cellar/1495c976-5d5a-11e7-954d-01aa75ed71a1.0006.01/DOC_1",
+    "edicao": "Publicação original em inglês",
+    "arquivo": "32017R1129.pdf",
+    "sha256": "5d3f3cf915d4dd1f2d30f1c94fd0dbdaf32198ed569d53a1945e8812d3431eb6",
+    "data_coleta": "2026-12-03T14:36:32.287894+00:00"
+  },
+  {
+    "celex": "32020R1503",
+    "titulo": "European crowdfunding service providers",
+    "fonte": "https://publications.europa.eu/resource/cellar/5f5898ca-1299-11eb-9a54-01aa75ed71a1.0006.01/DOC_1",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32020R1503",
+    "edicao": "Original em inglês, Jornal Oficial da União Europeia; verificar alterações e consolidações para a data pesquisada",
+    "sha256": "560d5d7cd056781683a50583ff7fdfebd0d72b3877239ce0c16cf3d46d7b1b75",
+    "data_coleta": "2026-12-03T14:34:11.891242+00:00",
+    "arquivo": "32020R1503.pdf"
+  },
+  {
+    "celex": "32023R1113",
+    "titulo": "Transfer of Funds Regulation",
+    "fonte": "https://publications.europa.eu/resource/cellar/48eca7a6-0660-11ee-b12e-01aa75ed71a1.0006.01/DOC_1",
+    "ficha": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023R1113",
+    "edicao": "Original em inglês, Jornal Oficial da União Europeia; verificar alterações e consolidações para a data pesquisada",
+    "sha256": "d7502c011527b67c3e12a221ad74afd6adaf7b2f93171e0f52d101dadbf25527",
+    "data_coleta": "2026-12-03T14:34:12.038783+00:00",
+    "arquivo": "32023R1113.pdf"
+  }
+]

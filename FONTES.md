@@ -1,0 +1,5 @@
+# Coleção europeia inicial
+
+O [pacote de originais](originais.zip) e o [manifesto CELEX](catalogo.json) preservam sete atos em inglês do Jornal Oficial consultados via Serviço das Publicações da União Europeia: MiCA, MiFID II, MiFIR, regime-piloto DLT, regulamento de prospectos, crowdfunding e transferências de fundos e criptoativos. O catálogo guarda a URL da manifestação, hash e edição. Para uma operação, conferir redação consolidada, atos alteradores, datas de aplicação, normas técnicas e implementação nacional.
+
+A primeira decisão do dossiê é a classificação do ativo e do serviço. O art. 2(4)(a) do MiCA exclui os criptoativos que se qualificam como instrumentos financeiros. Registrar fatos e fundamento para essa classificação antes de escolher o procedimento. As autoridades nacionais, ESMA e EBA exercem funções distintas conforme a atividade. Cada Estado-Membro tem linha própria no plano; esta edição contém atos da União. [MiCA no EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng) · [ESMA, implementação do MiCA](https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica)
